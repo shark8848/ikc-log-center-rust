@@ -4,9 +4,13 @@ version = "0.1.0"
 edition = "2021"
 description = "Rust SDK for ikc-log-center — async batched log delivery over HTTP, contract-aligned with the Python/Java SDKs"
 license = "MIT"
-repository = "https://github.com/shark8848/ikc-log-center"
+readme = "README.md"
+homepage = "https://github.com/shark8848/ikc-log-center-rust"
+documentation = "https://docs.rs/log-center-sdk"
+repository = "https://github.com/shark8848/ikc-log-center-rust"
 keywords = ["logging", "log-center", "sdk"]
 categories = ["development-tools::debugging"]
+rust-version = "1.70"
 
 [dependencies]
 chrono = "0.4"
