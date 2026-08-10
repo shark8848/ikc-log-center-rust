@@ -18,6 +18,21 @@
 | --- | --- |
 | 0.1.x | >= 1.4.x |
 
+## 安装
+
+```bash
+cargo add log-center-sdk
+```
+
+或手动添加到 `Cargo.toml`：
+
+```toml
+[dependencies]
+log-center-sdk = "0.1"
+```
+
+已发布至 [crates.io](https://crates.io/crates/log-center-sdk)，API 文档见 [docs.rs](https://docs.rs/log-center-sdk)。
+
 ## 快速开始
 
 ### 直接使用 client
